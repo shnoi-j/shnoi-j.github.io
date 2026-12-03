@@ -1,39 +1,32 @@
-# Chirpy Starter
+# Paper Reading
 
-[![Gem Version](https://img.shields.io/gem/v/jekyll-theme-chirpy)][gem]&nbsp;
-[![GitHub license](https://img.shields.io/github/license/cotes2020/chirpy-starter.svg?color=blue)][mit]
+논문 요약 블로그 — https://shnoi-j.github.io ([Chirpy](https://github.com/cotes2020/jekyll-theme-chirpy) 테마)
 
-A minimal, ready-to-use template for creating a blog with the [**Chirpy**][chirpy] Jekyll theme. Get up and running in minutes with all critical files pre-configured.
+## 새 논문 요약 쓰기
 
-## Why This Starter Exists
-
-When installing Chirpy through [RubyGems.org][gem], Jekyll can only read a subset of theme files (`_data`, `_layouts`, `_includes`, `_sass`, `assets`) and limited `_config.yml` options from the gem. As a result, users cannot enjoy the full out-of-the-box experience that Chirpy offers.
-
-To unlock all features, the following files must be present in your Jekyll site:
-
-```shell
-.
-├── _config.yml
-├── _plugins
-├── _tabs
-└── index.html
+```bash
+tools/new-post.sh "Attention Is All You Need"            # slug 자동 생성
+tools/new-post.sh "Some Paper Title" some-paper          # slug 직접 지정
 ```
 
-This starter bundles those files from the latest **Chirpy** release along with a [CD][CD] workflow, so you can start writing immediately.
+`_posts/YYYY-MM-DD-<slug>.md` 가 템플릿(`_templates/paper-summary.md`)으로 만들어집니다.
+내용을 채운 뒤 커밋·푸시하면 GitHub Actions가 1~2분 안에 배포합니다.
 
-## Usage
+```bash
+git add . && git commit -m "Add: <논문 제목>" && git push
+```
 
-Check out the [theme's docs](https://github.com/cotes2020/jekyll-theme-chirpy/wiki).
+- 그림: `assets/img/posts/<slug>/` 에 넣고 `![설명](/assets/img/posts/<slug>/fig1.png)`
+- 수식: `$$ ... $$` (MathJax, 기본 켜짐)
+- 분류: front matter의 `categories: [Paper Review, 분야]`, `tags: [...]`
+- 쓰다 만 글은 `_drafts/` 에 두면 배포되지 않습니다.
 
-## Contributing
+## 로컬 미리보기 (선택)
 
-This repository is automatically updated with new releases from the theme repository. If you encounter any issues or want to contribute to its improvement, please visit the [theme repository][chirpy] to provide feedback.
+Ruby 3.x 필요 (macOS 기본 Ruby 2.6은 너무 오래됨):
 
-## License
-
-This work is published under [MIT][mit] License.
-
-[gem]: https://rubygems.org/gems/jekyll-theme-chirpy
-[chirpy]: https://github.com/cotes2020/jekyll-theme-chirpy/
-[CD]: https://en.wikipedia.org/wiki/Continuous_deployment
-[mit]: https://github.com/cotes2020/chirpy-starter/blob/master/LICENSE
+```bash
+brew install ruby   # 안내에 따라 PATH 설정
+bundle install
+bundle exec jekyll serve   # http://127.0.0.1:4000
+```
