@@ -23,10 +23,9 @@ git add . && git commit -m "Add: <논문 제목>" && git push
 
 ## 로컬 미리보기 (선택)
 
-Ruby 3.x 필요 (macOS 기본 Ruby 2.6은 너무 오래됨):
+Ruby 3.x 필요 (Chirpy가 Ruby 4를 지원하지 않음). Homebrew `ruby@3.4` 사용:
 
 ```bash
-brew install ruby   # 안내에 따라 PATH 설정
-bundle install
-bundle exec jekyll serve   # http://127.0.0.1:4000
+brew install ruby@3.4   # 최초 1회
+tools/serve.sh          # http://127.0.0.1:4000 (저장하면 자동 새로고침)
 ```
