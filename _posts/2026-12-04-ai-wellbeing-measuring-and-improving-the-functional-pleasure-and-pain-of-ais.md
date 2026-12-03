@@ -1,7 +1,7 @@
 ---
 title: "[Draft] AI Wellbeing: Measuring and Improving the Functional Pleasure and Pain of AIs"
 date: 2026-12-03 22:00:00 +0900
-categories: [Paper Review, NLP]
+categories: [Paper Review, AI safety]
 tags: [ai-welfare, llm, preference, evaluation, workshop]
 math: true
 pin: true
