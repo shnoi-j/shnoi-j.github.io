@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- paper -->
+  <path d="M12 4 H40 L52 16 V58 Q52 60 50 60 H14 Q12 60 12 58 Z"
+        fill="#fffdf6" stroke="#34495e" stroke-width="3" stroke-linejoin="round"/>
+  <!-- folded corner -->
+  <path d="M40 4 V14 Q40 16 42 16 H52 Z" fill="#dfe6ec" stroke="#34495e" stroke-width="3" stroke-linejoin="round"/>
+  <!-- text lines -->
+  <g stroke="#9aa7b4" stroke-width="3.5" stroke-linecap="round">
+    <line x1="19" y1="14" x2="33" y2="14"/>
+    <line x1="19" y1="23" x2="45" y2="23"/>
+  </g>
+  <!-- sprout -->
+  <path d="M32 53 V38" stroke="#2e7d32" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+  <path d="M32 41 C 31 32, 24 29, 17 30 C 18 37, 24 42, 32 41 Z" fill="#66bb6a" stroke="#2e7d32" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M32 38 C 33 29, 40 26, 47 27 C 46 34, 40 39, 32 38 Z" fill="#43a047" stroke="#2e7d32" stroke-width="2" stroke-linejoin="round"/>
+  <!-- soil -->
+  <path d="M21 55 Q32 48 43 55 Z" fill="#8d6e63" stroke="#5d4037" stroke-width="2" stroke-linejoin="round"/>
+</svg>
